@@ -1,14 +1,14 @@
 ## Helpful commands:
 ### Create a new branch
-* > git checkout -b <branch name>
+> git checkout -b <branch name>
 * Switch branches
-* > git checkout <branch name>
+> git checkout <branch name>
 * Add all changes to git tracking
-* > git add .
+> git add .
 * Commit changes
-* > git commit -m "<message>"
+> git commit -m "<message>"
 * Push changes
-* > git push
+> git push
 
 ## Procedures
 ### Create a new branch
