@@ -1,7 +1,9 @@
 ## Helpful commands:
 ### Create a new branch
 * git checkout -b <branch name>
-* Switch branches
+* 
+***
+Switch branches
 * git checkout <branch name>
 * Add all changes to git tracking
 * git add .
